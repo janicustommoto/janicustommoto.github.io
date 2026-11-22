@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=2">
+  <link rel="stylesheet" href="assets/site.css?v=5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -72,10 +72,16 @@
           </ul>
         </div>
 
-        <div class="hero-stack" aria-label="Recent builds">
-          <figure class="phone p1"><video src="media/gd110-build-reel.mp4" poster="media/gd110-build-reel-cover.jpg" muted loop playsinline preload="none" data-auto></video></figure>
-          <figure class="phone p2"><video src="media/gs150-black-build-reel.mp4" poster="media/gs150-black-build-reel-cover.jpg" muted loop playsinline preload="metadata" data-auto></video></figure>
-          <figure class="phone p3"><video src="media/bmx-bobber-reel.mp4" poster="media/bmx-bobber-reel-cover.jpg" muted loop playsinline preload="none" data-auto></video></figure>
+        <div class="hero-side">
+          <div class="hero-stack" id="hero-car" aria-label="Recent builds, swipe to browse">
+          <button class="phone" data-video="media/gs150-black-build-reel.mp4" aria-label="Suzuki GS150 black build video"><video src="media/gs150-black-build-reel.mp4" poster="media/gs150-black-build-reel-cover.jpg" muted loop playsinline preload="none"></video><span class="play" aria-hidden="true">▶</span></button>
+          <button class="phone" data-video="media/gd110-build-reel.mp4" aria-label="Suzuki GD110 build video"><video src="media/gd110-build-reel.mp4" poster="media/gd110-build-reel-cover.jpg" muted loop playsinline preload="none"></video><span class="play" aria-hidden="true">▶</span></button>
+          <button class="phone" data-video="media/bmx-bobber-reel.mp4" aria-label="BMX Bobber video"><video src="media/bmx-bobber-reel.mp4" poster="media/bmx-bobber-reel-cover.jpg" muted loop playsinline preload="none"></video><span class="play" aria-hidden="true">▶</span></button>
+          <button class="phone" data-video="media/gs150-blue-build-reel.mp4" aria-label="Suzuki GS150 blue build video"><video src="media/gs150-blue-build-reel.mp4" poster="media/gs150-blue-build-reel-cover.jpg" muted loop playsinline preload="none"></video><span class="play" aria-hidden="true">▶</span></button>
+          <button class="phone" data-video="media/honda-deluxe-reel.mp4" aria-label="Honda Deluxe 125 video"><video src="media/honda-deluxe-reel.mp4" poster="media/honda-deluxe-reel-cover.jpg" muted loop playsinline preload="none"></video><span class="play" aria-hidden="true">▶</span></button>
+          <button class="phone" data-video="media/gd110-before-after-reel.mp4" aria-label="GD110 before vs after video"><video src="media/gd110-before-after-reel.mp4" poster="media/gd110-before-after-reel-cover.jpg" muted loop playsinline preload="none"></video><span class="play" aria-hidden="true">▶</span></button>
+          </div>
+          <div class="dots hero-dots" id="hero-dots"></div>
         </div>
       </div>
       <a class="scroll-cue" href="#services" aria-label="Scroll down"><span></span></a>
@@ -168,7 +174,7 @@
           </div>
           <p class="head-note">Har build us ke malik ki pasand ke mutabiq. Tasveer par click karein, poori size mein khulegi.</p>
         </div>
-        <div class="builds">
+        <div class="builds" data-carousel>
           <a class="build reveal" href="img/cut/gs150-blue.jpg" data-lightbox>
             <img src="img/cut/gs150-blue.jpg" alt="Suzuki GS150 custom build: modified front shocks, tubeless tyres, front and rear disc brakes" loading="lazy">
             <div class="build-info"><p class="model">Suzuki GS150</p><p class="tags">Modified front shocks · Tubeless · Front &amp; rear disc</p></div>
@@ -192,6 +198,7 @@
             <div class="build-info"><p class="model">Honda Deluxe 125</p><p class="tags">Long shocks · Japanese rims</p></div>
           </a>
         </div>
+        <p class="swipe-hint">← Swipe karein · tap karein, poori photo/video khulegi →</p>
       </div>
     </section>
 
@@ -221,7 +228,7 @@
           <a class="btn btn-red reveal" href="https://wa.me/923219441104?text=Assalam%20o%20Alaikum%2C%20GS150%20ke%20kaam%20ke%20baare%20mein%20poochna%20hai" target="_blank" rel="noopener">Apni GS150 ke liye WhatsApp karein</a>
         </div>
       </div>
-      <div class="strip" aria-label="GS150 Model 2026 details">
+      <div class="strip" aria-label="GS150 Model 2026 details" data-carousel>
         <a href="img/gs150-2026-alloy-rims.jpg" data-lightbox><img src="img/gs150-2026-alloy-rims.jpg" alt="Japanese alloy rims aur tubeless tyres" loading="lazy"></a>
         <a href="img/gs150-2026-disc-brake.jpg" data-lightbox><img src="img/gs150-2026-disc-brake.jpg" alt="Front disc brake" loading="lazy"></a>
         <a href="img/gs150-2026-long-shocks.jpg" data-lightbox><img src="img/gs150-2026-long-shocks.jpg" alt="Front long shocks" loading="lazy"></a>
@@ -247,7 +254,7 @@
           </div>
         </div>
       </div>
-      <div class="reels" id="reel-row">
+      <div class="reels" id="reel-row" data-carousel>
         <button class="reel" data-video="media/jcm-intro.mp4" id="intro"><img src="media/jcm-intro-cover.jpg" alt="" loading="lazy"><span class="reel-t">Jani Custom Moto, 30 second mein</span><span class="play">▶</span></button>
         <button class="reel" data-video="media/gs150-2026-awaz-short.mp4"><img src="media/gs150-2026-awaz-short-cover.jpg" alt="" loading="lazy"><span class="reel-t">GS150 2026, Jani Bhai ki awaz mein</span><span class="play">▶</span></button>
         <button class="reel" data-video="media/gs150-before-after.mp4"><img src="media/gs150-before-after-cover.jpg" alt="" loading="lazy"><span class="reel-t">GS150 before vs after</span><span class="play">▶</span></button>
@@ -346,6 +353,6 @@
     <div class="lb-body" id="lb-body"></div>
   </div>
 
-  <script src="assets/site.js?v=1" defer></script>
+  <script src="assets/site.js?v=3" defer></script>
 </body>
 </html>

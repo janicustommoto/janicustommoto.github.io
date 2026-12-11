@@ -192,6 +192,7 @@ h2 { font-size: clamp(2.8rem, 6.4vw, 5.6rem); line-height: .95; }
 
 /* feature */
 .feature { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(40px, 7vw, 100px); align-items: center; }
+.feature-rev { grid-template-columns: 1.2fr .8fr; }
 .feature-media { display: grid; place-items: center; position: relative; }
 .feature-media::before { content: ""; position: absolute; width: 80%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(227,38,28,.45), transparent); filter: blur(20px); }
 .phone-lg { position: relative; width: min(340px, 100%); }
@@ -320,6 +321,7 @@ blockquote { margin: 28px 0 20px; padding-left: 22px; border-left: 3px solid var
   .hero-copy .hero-tags { order: 6; }
   .hero-stack { height: 460px; }
   .feature { grid-template-columns: 1fr; }
+  .feature-rev .feature-media { order: -1; }
   .jani { grid-template-columns: 1fr; }
   .cta-in { grid-template-columns: 1fr; }
   .mascot { width: 200px; }

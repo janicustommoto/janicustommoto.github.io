@@ -360,3 +360,12 @@ blockquote { margin: 28px 0 20px; padding-left: 22px; border-left: 3px solid var
 .dots button.on { width: 26px; background: var(--red); }
 .swipe-hint { display: none; text-align: center; font-size: .82rem; font-weight: 700; color: var(--muted); margin: 10px 0 0; letter-spacing: .5px; }
 @media (max-width: 560px) { .swipe-hint { display: block; } }
+
+/* royal blue poster */
+.rb-poster { display: grid; grid-template-columns: minmax(0, 420px) 1fr; gap: clamp(24px, 5vw, 60px); align-items: center; margin-top: 70px; }
+.rb-poster a { display: block; border-radius: var(--r); overflow: hidden; border: 1px solid var(--line); box-shadow: 0 40px 80px -40px rgba(30,30,60,.6); }
+.rb-poster img { width: 100%; height: auto; }
+.rb-poster h3 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); line-height: 1; margin-bottom: 14px; }
+.rb-poster p { color: var(--muted); margin: 0 0 10px; max-width: 420px; }
+.rb-note { font-size: .8rem; letter-spacing: 2px; text-transform: uppercase; }
+@media (max-width: 760px) { .rb-poster { grid-template-columns: 1fr; margin-top: 40px; } }
